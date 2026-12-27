@@ -11,6 +11,8 @@
 
 - **B03 — Саттон/Барто, выбранные положения REVIEWED:** [карта 17 глав и результаты авторов](scientific_canon/B03_RL_BOOK_MAP.md) · [атлас 20 алгоритмов M02](scientific_canon/B03_RL_ALGORITHMS.md) · [сравнение научных и инженерных альтернатив](scientific_canon/B03_RL_ALTERNATIVES.md). Эксперименты NOT_RUN.
 
+- **B03/CH02 — REVIEWED:** [теория бандитов и конкурирующие методы](scientific_canon/B03_CH02_BANDITS.md) · [BND-00–06: проект сравнительных испытаний](scientific_canon/B03_CH02_BANDIT_PROTOCOL.md). NOT_RUN.
+
 ## Книги, учебники и справочники (50 позиций)
 | ID | Источник | Область применения |
 |---|---|---|
@@ -66,7 +68,7 @@
 | B49 | McConnell — Software Estimation | трудозатраты |
 | B50 | Varian — Intermediate Microeconomics | экономическая оптимизация |
 
-## Научные публикации-кандидаты (38 позиций)
+## Научные публикации-кандидаты (43 позиции)
 | ID | Работа | Вопрос |
 |---|---|---|
 | S01 | [Curriculum Learning](https://doi.org/10.1145/1553374.1553380) | последовательность задач |
@@ -108,6 +110,11 @@
 | S36 | [DSPy](https://arxiv.org/abs/2310.03714) | оптимизация LM-пайплайнов |
 | S37 | [Agent Lightning](https://arxiv.org/abs/2508.03680) | отдельный контур RL для агентов |
 | S38 | [Agent Lightning v1.0](https://arxiv.org/abs/2608.17528) | harnessed agentic RL |
+| S39 | [Auer et al., Finite-time Analysis of the Multiarmed Bandit Problem](https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Auer%2Bal%3A2002.pdf) | UCB1, regret (теорема 1 изучена выборочно) |
+| S40 | [Agrawal & Goyal, Analysis of Thompson Sampling](https://proceedings.mlr.press/v23/agrawal12.html) | Bayesian exploration |
+| S41 | [Li et al., A Contextual-Bandit Approach](https://arxiv.org/abs/1003.0146) | LinUCB |
+| S42 | [Garivier & Moulines, Non-Stationary Bandit Problems](https://arxiv.org/abs/0805.3415) | drift, UCB |
+| S43 | [Li et al., Unbiased Offline Evaluation](https://arxiv.org/abs/1003.5956) | replay, coverage |
 
 ## Порядок научного разбора
 Для каждого источника — библиографическая запись и версия → научная проблема → точный раздел и страница → формулы и переменные → алгоритм и альтернативы → фактические эксперименты авторов → результаты и ограничения → применимость к классам A0–A7 → гипотеза FATHER → эксперимент и доказательство → вывод. Затем техническое и экономическое сравнение. Публиковать только собственные конспекты и библиографию, без копирования книг.
