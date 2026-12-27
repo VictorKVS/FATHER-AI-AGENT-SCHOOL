@@ -5,6 +5,10 @@
 
 [Регламент научного канона](scientific_canon/CANON_POLICY.md) · [Паспорт источника](scientific_canon/SOURCE_PASSPORT_TEMPLATE.md) · [Первый разбор первоисточников](scientific_canon/SOURCE_REVIEW_001.md)
 
+## Детальный разбор канона
+
+- **B13, гл. 2 — REVIEWED (выбранные положения):** [научный паспорт и формализация M01](scientific_canon/B13_CH02_AGENT_ARCHITECTURE.md) · [учебная матрица A0–A7 и протоколы](scientific_canon/B13_CH02_EDUCATIONAL_MAPPING.md). Эксперименты NOT_RUN; весь источник B13 не считается квалифицированным.
+
 ## Книги, учебники и справочники (50 позиций)
 | ID | Источник | Область применения |
 |---|---|---|
