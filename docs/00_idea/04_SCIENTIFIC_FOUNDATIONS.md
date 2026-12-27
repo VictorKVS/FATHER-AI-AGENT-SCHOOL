@@ -9,6 +9,8 @@
 
 - **B13, гл. 2 — REVIEWED (выбранные положения):** [научный паспорт и формализация M01](scientific_canon/B13_CH02_AGENT_ARCHITECTURE.md) · [учебная матрица A0–A7 и протоколы](scientific_canon/B13_CH02_EDUCATIONAL_MAPPING.md). Эксперименты NOT_RUN; весь источник B13 не считается квалифицированным.
 
+- **B03 — Саттон/Барто, выбранные положения REVIEWED:** [карта 17 глав и результаты авторов](scientific_canon/B03_RL_BOOK_MAP.md) · [атлас 20 алгоритмов M02](scientific_canon/B03_RL_ALGORITHMS.md) · [сравнение научных и инженерных альтернатив](scientific_canon/B03_RL_ALTERNATIVES.md). Эксперименты NOT_RUN.
+
 ## Книги, учебники и справочники (50 позиций)
 | ID | Источник | Область применения |
 |---|---|---|
@@ -64,7 +66,7 @@
 | B49 | McConnell — Software Estimation | трудозатраты |
 | B50 | Varian — Intermediate Microeconomics | экономическая оптимизация |
 
-## Научные публикации-кандидаты (30 позиций)
+## Научные публикации-кандидаты (38 позиций)
 | ID | Работа | Вопрос |
 |---|---|---|
 | S01 | [Curriculum Learning](https://doi.org/10.1145/1553374.1553380) | последовательность задач |
@@ -98,6 +100,14 @@
 | S28 | [AgentBench](https://arxiv.org/abs/2308.03688) | оценивание агентов |
 | S29 | [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) | качество судей |
 | S30 | [Measuring AI Ability to Complete Long Tasks](https://arxiv.org/abs/2503.14499) | длительность и сложность задач |
+| S31 | [Playing Atari with Deep Reinforcement Learning](https://arxiv.org/abs/1312.5602) | DQN |
+| S32 | [Proximal Policy Optimization](https://arxiv.org/abs/1707.06347) | PPO |
+| S33 | [Soft Actor-Critic](https://arxiv.org/abs/1801.01290) | SAC |
+| S34 | [Conservative Q-Learning](https://arxiv.org/abs/2006.04779) | offline RL |
+| S35 | [DeepSeekMath](https://arxiv.org/abs/2402.03300) | GRPO |
+| S36 | [DSPy](https://arxiv.org/abs/2310.03714) | оптимизация LM-пайплайнов |
+| S37 | [Agent Lightning](https://arxiv.org/abs/2508.03680) | отдельный контур RL для агентов |
+| S38 | [Agent Lightning v1.0](https://arxiv.org/abs/2608.17528) | harnessed agentic RL |
 
 ## Порядок научного разбора
 Для каждого источника — библиографическая запись и версия → научная проблема → точный раздел и страница → формулы и переменные → алгоритм и альтернативы → фактические эксперименты авторов → результаты и ограничения → применимость к классам A0–A7 → гипотеза FATHER → эксперимент и доказательство → вывод. Затем техническое и экономическое сравнение. Публиковать только собственные конспекты и библиографию, без копирования книг.

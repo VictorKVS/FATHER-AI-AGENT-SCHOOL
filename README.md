@@ -84,7 +84,8 @@ flowchart TD
 
 - [B13/CH02 — архитектура агента, математическая модель и альтернативы](docs/00_idea/scientific_canon/B13_CH02_AGENT_ARCHITECTURE.md).
 - [FTR-EDU-CUR-001 — учебная матрица A0–A7, закрепление и испытания](docs/00_idea/scientific_canon/B13_CH02_EDUCATIONAL_MAPPING.md).
-- Далее: B03 — обучение с подкреплением, затем исследования любопытства и обучения через опыт. Стадия идеи, собственных испытаний пока нет.
+- [B03 — Саттон/Барто: научная карта 17 глав](docs/00_idea/scientific_canon/B03_RL_BOOK_MAP.md) · [20 алгоритмов и формулы](docs/00_idea/scientific_canon/B03_RL_ALGORITHMS.md) · [сравнение методов и конкурирующих систем](docs/00_idea/scientific_canon/B03_RL_ALTERNATIVES.md).
+- Далее: подробное изучение B03, гл. 2 — бандиты, затем MDP и TD. Стадия идеи, собственных испытаний пока нет.
 
 ## Паспорт последующих этапов
 
