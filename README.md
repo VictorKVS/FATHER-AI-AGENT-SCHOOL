@@ -88,7 +88,8 @@ flowchart TD
 - [B03/CH02 — многорукие бандиты: выводы, алгоритмы, научное сравнение](docs/00_idea/scientific_canon/B03_CH02_BANDITS.md) · [BND-00–06 — протокол экспериментов](docs/00_idea/scientific_canon/B03_CH02_BANDIT_PROTOCOL.md).
 - [B03/CH03 — конечные MDP, функции ценности и Беллман](docs/00_idea/scientific_canon/B03_CH03_MDP.md) · [Python-эталон](docs/00_idea/scientific_canon/mdp_reference.py) · [MDP-00 evidence](docs/00_idea/scientific_canon/MDP_00_EVIDENCE.txt). Семь синтетических unit-тестов PASS; MDP-01–06 запланированы, квалификация не выполнена.
 - [B03/CH04 — динамическое программирование, PI/VI, GPI](docs/00_idea/scientific_canon/B03_CH04_DP.md) · [Python-эталон](docs/00_idea/scientific_canon/dp_reference.py) · [DP-00 evidence](docs/00_idea/scientific_canon/DP_00_EVIDENCE.txt). 10 синтетических unit-тестов PASS; DP-01–06 запланированы, квалификация не выполнена.
-- Далее: B03/CH05 — методы Монте-Карло, оценивание и управление по полным эпизодам. Стадия идеи; нет испытаний рабочих агентов.
+- [B03/CH05 — Monte Carlo, first/every visit, on/off-policy, IS](docs/00_idea/scientific_canon/B03_CH05_MC.md) · [Python-эталон](docs/00_idea/scientific_canon/mc_reference.py) · [MC-00 evidence](docs/00_idea/scientific_canon/MC_00_EVIDENCE.txt). 10 синтетических unit-тестов PASS; 20 повторений prediction; MC-01–06 запланированы, квалификация не выполнена.
+- Далее: B03/CH06 — Temporal-Difference, SARSA, Q-learning и Expected SARSA. Стадия идеи; нет испытаний рабочих агентов.
 
 ## Паспорт последующих этапов
 
