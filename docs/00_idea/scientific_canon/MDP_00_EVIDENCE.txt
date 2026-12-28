@@ -1,0 +1,67 @@
+MDP-00 — 28.12.2026, synthetic reference only
+Python 3.12.16, standard library; no network or model calls.
+SHA-256 mdp_reference.py: 71b71782cbd3ef2666dee8072fd1b88bd5beda0dfd53c4e7784176980d19fb20
+
+Command: python mdp_reference.py
+
+test_baselines (__main__.ContractTests.test_baselines) ... ok
+test_bellman (__main__.ContractTests.test_bellman) ... ok
+test_denial (__main__.ContractTests.test_denial) ... ok
+test_discount (__main__.ContractTests.test_discount) ... ok
+test_exact_metrics (__main__.ContractTests.test_exact_metrics) ... ok
+test_probabilities (__main__.ContractTests.test_probabilities) ... ok
+test_terminal (__main__.ContractTests.test_terminal) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+{
+  "gamma": 0.9,
+  "metric_order": [
+    "discounted_return",
+    "verified_success_probability",
+    "expected_searches"
+  ],
+  "q": {
+    "two": {
+      "stop": 0.0,
+      "search": 5.984
+    },
+    "one": {
+      "stop": 0.0,
+      "search": 4.3999999999999995
+    },
+    "verified": {
+      "stop": 0.0,
+      "publish": 10.0
+    },
+    "success": {},
+    "incomplete": {}
+  },
+  "optimal_policy": {
+    "two": "search",
+    "one": "search",
+    "verified": "publish"
+  },
+  "optimal": [
+    5.984,
+    0.84,
+    1.4
+  ],
+  "one_search": [
+    4.3999999999999995,
+    0.6,
+    1.0
+  ],
+  "greedy_stop": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "low_gamma_policy": {
+    "two": "stop",
+    "one": "stop",
+    "verified": "publish"
+  }
+}
