@@ -51,3 +51,9 @@
 - Разобраны §§3.1–3.8, печ. стр. 74–101 (включая библиографический блок). [Паспорт](scientific_canon/B03_CH03_MDP.md), M03-01–05, A0–A7, альтернативы FSM/POMDP/CMDP, проект MDP-01–06. Источники Sutton–Barto, Kaelbling et al., Altman; альтернативы локализованы, не квалифицированы.
 - [Код](scientific_canon/mdp_reference.py) и [evidence](scientific_canon/MDP_00_EVIDENCE.txt): Python standard library, 7/7 локальных unit PASS, точная синтетическая модель при γ=0,9: G=5,984, P=0,84, E[поиски]=1,4. Предпосылки заданы искусственно, LLM-обучения/интеграции нет. Нет внешних вызовов и закупок; реальный TCO не измерен. ADR-M03 предложен, не утверждён; ALINA/POLYGON не изменялись.
 - Далее B03/CH04 — оценивание/улучшение политики, policy iteration, value iteration; сверка с точным эталоном. Стадия идеи не завершена.
+
+
+## 28.12.2026 — B03/CH04: динамическое программирование
+- Разобраны §§4.1–4.8, печ. стр. 102–121 (включая библиографический блок). [Паспорт](scientific_canon/B03_CH04_DP.md): M04-01–04, оценка/улучшение политики, PI, VI, GPI, сжатие и residual, A0–A7, проект DP-01–06. Источники Sutton–Barto, Puterman, Bertsekas; альтернативные книги локализованы, не квалифицированы.
+- [Код](scientific_canon/dp_reference.py), [evidence](scientific_canon/DP_00_EVIDENCE.txt): 10/10 unit PASS, прежний MDP-00 неизменён, γ=0,9, residual tolerance 1e-10. PI/VI sync/reverse in-place совпали V(two)=5,984, Pуспеха=0,84; backup 15/9/3, outcome terms 74/56/24. В циклическом эталоне backup VI/PI=218/220, outcome terms 874/446. Это сравнение операций, не тайминг и не оценка ALINA. Нет LLM/API и новых закупок; реальный TCO не измерен. ADR-M04 PROPOSED, ALINA/POLYGON не изменялись.
+- Далее B03/CH05 — Monte Carlo Methods, оценка по траекториям и управление. Стадия идеи продолжается.
