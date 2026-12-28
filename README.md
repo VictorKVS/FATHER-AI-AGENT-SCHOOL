@@ -86,7 +86,8 @@ flowchart TD
 - [FTR-EDU-CUR-001 — учебная матрица A0–A7, закрепление и испытания](docs/00_idea/scientific_canon/B13_CH02_EDUCATIONAL_MAPPING.md).
 - [B03 — Саттон/Барто: научная карта 17 глав](docs/00_idea/scientific_canon/B03_RL_BOOK_MAP.md) · [20 алгоритмов и формулы](docs/00_idea/scientific_canon/B03_RL_ALGORITHMS.md) · [сравнение методов и конкурирующих систем](docs/00_idea/scientific_canon/B03_RL_ALTERNATIVES.md).
 - [B03/CH02 — многорукие бандиты: выводы, алгоритмы, научное сравнение](docs/00_idea/scientific_canon/B03_CH02_BANDITS.md) · [BND-00–06 — протокол экспериментов](docs/00_idea/scientific_canon/B03_CH02_BANDIT_PROTOCOL.md).
-- Далее: B03/CH03 — конечные марковские процессы, функции ценности и Беллман. Стадия идеи, собственных испытаний пока нет.
+- [B03/CH03 — конечные MDP, функции ценности и Беллман](docs/00_idea/scientific_canon/B03_CH03_MDP.md) · [Python-эталон](docs/00_idea/scientific_canon/mdp_reference.py) · [MDP-00 evidence](docs/00_idea/scientific_canon/MDP_00_EVIDENCE.txt). Семь синтетических unit-тестов PASS; MDP-01–06 запланированы, квалификация не выполнена.
+- Далее: B03/CH04 — динамическое программирование, оценивание и улучшение политики. Стадия идеи; нет испытаний рабочих агентов.
 
 ## Паспорт последующих этапов
 
