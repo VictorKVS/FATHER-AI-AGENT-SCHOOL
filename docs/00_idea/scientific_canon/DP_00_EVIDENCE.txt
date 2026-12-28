@@ -1,0 +1,148 @@
+DP-00 — 28.12.2026; SYNTHETIC_REFERENCE only
+Python 3.12.16; standard library; no network or model calls.
+SHA-256:
+5d9e334b9965832df254af02d70f89e2e7f67f9fb9598bf7a81a79b810287f57  dp_reference.py
+71b71782cbd3ef2666dee8072fd1b88bd5beda0dfd53c4e7784176980d19fb20  mdp_reference.py
+
+Command: python dp_reference.py
+
+test_cycle (__main__.DPTests.test_cycle) ... ok
+test_fail_closed (__main__.DPTests.test_fail_closed) ... ok
+test_fixed_policy (__main__.DPTests.test_fixed_policy) ... ok
+test_low_discount (__main__.DPTests.test_low_discount) ... ok
+test_malformed_model (__main__.DPTests.test_malformed_model) ... ok
+test_policy_iteration_oracle (__main__.DPTests.test_policy_iteration_oracle) ... ok
+test_residual_bound (__main__.DPTests.test_residual_bound) ... ok
+test_reverse_sweep (__main__.DPTests.test_reverse_sweep) ... ok
+test_terminal_and_tie (__main__.DPTests.test_terminal_and_tie) ... ok
+test_value_iteration_oracle (__main__.DPTests.test_value_iteration_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK
+{
+  "gamma": 0.9,
+  "residual_tolerance": 1e-10,
+  "metric_order": [
+    "discounted_return",
+    "verified_success_probability",
+    "expected_searches"
+  ],
+  "results": {
+    "PI": {
+      "values": {
+        "two": 5.984,
+        "one": 4.3999999999999995,
+        "verified": 10.0,
+        "success": 0.0,
+        "incomplete": 0.0
+      },
+      "policy": {
+        "two": "search",
+        "one": "search",
+        "verified": "publish"
+      },
+      "work": {
+        "backups": 15,
+        "outcome_terms": 74,
+        "sweeps": 5
+      },
+      "residual": 0.0,
+      "start_value_trace": [
+        0.0,
+        0.0,
+        5.984
+      ],
+      "expected_metrics": [
+        5.984,
+        0.84,
+        1.4
+      ]
+    },
+    "VI_sync": {
+      "values": {
+        "two": 5.984,
+        "one": 4.3999999999999995,
+        "verified": 10.0,
+        "success": 0.0,
+        "incomplete": 0.0
+      },
+      "policy": {
+        "two": "search",
+        "one": "search",
+        "verified": "publish"
+      },
+      "work": {
+        "backups": 9,
+        "outcome_terms": 56,
+        "sweeps": 3
+      },
+      "residual": 0.0,
+      "start_value_trace": [
+        0.0,
+        0.0,
+        4.3999999999999995,
+        5.984
+      ],
+      "expected_metrics": [
+        5.984,
+        0.84,
+        1.4
+      ]
+    },
+    "VI_reverse_in_place": {
+      "values": {
+        "two": 5.984,
+        "one": 4.3999999999999995,
+        "verified": 10.0,
+        "success": 0.0,
+        "incomplete": 0.0
+      },
+      "policy": {
+        "two": "search",
+        "one": "search",
+        "verified": "publish"
+      },
+      "work": {
+        "backups": 3,
+        "outcome_terms": 24,
+        "sweeps": 1
+      },
+      "residual": 0.0,
+      "start_value_trace": [
+        0.0,
+        5.984
+      ],
+      "expected_metrics": [
+        5.984,
+        0.84,
+        1.4
+      ]
+    },
+    "VI_cycle": {
+      "value": 9.999999999058732,
+      "policy": {
+        "loop": "stay"
+      },
+      "work": {
+        "backups": 218,
+        "outcome_terms": 874,
+        "sweeps": 218
+      },
+      "residual": 9.412737256297987e-11
+    },
+    "PI_cycle": {
+      "value": 9.999999999046965,
+      "policy": {
+        "loop": "stay"
+      },
+      "work": {
+        "backups": 220,
+        "outcome_terms": 446,
+        "sweeps": 220
+      },
+      "residual": 9.530332079066284e-11
+    }
+  }
+}
