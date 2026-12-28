@@ -1,0 +1,153 @@
+FTR-EDU-SRC-B03-CH05 / MC-00 — ACTUAL SYNTHETIC EVIDENCE
+Date 2026-12-28 (client); qualification NOT_PERFORMED
+Command: python mc_reference.py
+Python 3.12.16
+SHA256:
+71b71782cbd3ef2666dee8072fd1b88bd5beda0dfd53c4e7784176980d19fb20  mc_work/mdp_reference.py
+b16e8521e533f6d2cdf3914aaccbc02f2188f40e5ee7d64e208682ba3f425a69  mc_work/mc_reference.py
+
+test_control_and_holdout (__main__.Tests.test_control_and_holdout) ... ok
+test_coverage (__main__.Tests.test_coverage) ... ok
+test_exact_oracle_unchanged (__main__.Tests.test_exact_oracle_unchanged) ... ok
+test_first_every_revisit (__main__.Tests.test_first_every_revisit) ... ok
+test_mask (__main__.Tests.test_mask) ... ok
+test_off_policy_weights (__main__.Tests.test_off_policy_weights) ... ok
+test_on_policy_weight_one (__main__.Tests.test_on_policy_weight_one) ... ok
+test_return (__main__.Tests.test_return) ... ok
+test_truncation (__main__.Tests.test_truncation) ... ok
+test_zero_weight_and_undefined_wis (__main__.Tests.test_zero_weight_and_undefined_wis) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.147s
+
+OK
+
+{
+  "exact": 5.984,
+  "gamma": 0.9,
+  "behavior": "uniform allowed actions",
+  "evaluation": [
+    {
+      "n_per_replication": 100,
+      "replications": 20,
+      "on": {
+        "mean": 6.04475,
+        "rmse": 0.4367782618217173,
+        "defined_replicates": 20
+      },
+      "ois": {
+        "mean": 5.6576,
+        "rmse": 1.4012782735773792,
+        "defined_replicates": 20
+      },
+      "wis": {
+        "mean": 5.807770674928081,
+        "rmse": 0.7006142788236559,
+        "defined_replicates": 20
+      },
+      "pdis": {
+        "mean": 5.636799999999999,
+        "rmse": 1.5985603523170469,
+        "defined_replicates": 20
+      },
+      "mean_ess": 19.546070171791385,
+      "first_every_identical": true
+    },
+    {
+      "n_per_replication": 1000,
+      "replications": 20,
+      "on": {
+        "mean": 5.942690000000001,
+        "rmse": 0.11582688807008543,
+        "defined_replicates": 20
+      },
+      "ois": {
+        "mean": 5.957439999999999,
+        "rmse": 0.4032238881812434,
+        "defined_replicates": 20
+      },
+      "wis": {
+        "mean": 5.950068625747665,
+        "rmse": 0.19969139405782618,
+        "defined_replicates": 20
+      },
+      "pdis": {
+        "mean": 5.951039999999992,
+        "rmse": 0.4664642151333776,
+        "defined_replicates": 20
+      },
+      "mean_ess": 202.51335679690519,
+      "first_every_identical": true
+    },
+    {
+      "n_per_replication": 10000,
+      "replications": 20,
+      "on": {
+        "mean": 5.969793499999994,
+        "rmse": 0.03860427754796708,
+        "defined_replicates": 20
+      },
+      "ois": {
+        "mean": 5.945040000000011,
+        "rmse": 0.12347034688539169,
+        "defined_replicates": 20
+      },
+      "wis": {
+        "mean": 5.9771544577924285,
+        "rmse": 0.08698548936150176,
+        "defined_replicates": 20
+      },
+      "pdis": {
+        "mean": 5.935760000000039,
+        "rmse": 0.1430114373048371,
+        "defined_replicates": 20
+      },
+      "mean_ess": 2011.7837790620156,
+      "first_every_identical": true
+    }
+  ],
+  "control": {
+    "train_episodes": 10000,
+    "epsilon": 0.2,
+    "seed": 300,
+    "policy": {
+      "two": "search",
+      "one": "search",
+      "verified": "publish"
+    },
+    "counts": {
+      "two/stop": 1037,
+      "two/search": 8963,
+      "one/stop": 367,
+      "verified/publish": 6573,
+      "verified/stop": 712,
+      "one/search": 3226
+    },
+    "q": {
+      "two/stop": 0.0,
+      "two/search": 5.102287180631495,
+      "one/stop": 0.0,
+      "verified/publish": 10.0,
+      "verified/stop": 0.0,
+      "one/search": 3.831990080595168
+    },
+    "holdout": {
+      "episodes": 5000,
+      "value": 5.9661800000000005,
+      "success": 0.839,
+      "searches": 1.4054
+    },
+    "exact_audit": [
+      5.984,
+      0.84,
+      1.4
+    ]
+  },
+  "on_training_episodes": 200000,
+  "off_training_episodes": 200000,
+  "control_training_episodes": 10000,
+  "holdout_episodes": 5000,
+  "model_api_calls": 0,
+  "qualification": "NOT_PERFORMED"
+}
+No API/LLM calls. No additional purchases. Timing from unit runner is not a production benchmark.
